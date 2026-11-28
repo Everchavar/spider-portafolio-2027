@@ -21,7 +21,7 @@
 -----------------------------------------
 
 <div align="center">
-<div style="display: flex; justify-content: center; gap: 20px;">
+<div style="display: flex; justify-content: center; gap: 30px;">
 <img 
   src="./assets/spidergif.gif"
   alt="Spider-Man Logo"
@@ -40,10 +40,29 @@
 <div align="center">
 
 # Tecnologías y lenguaje usado 💻
-
+<div style="display: flex; justify-content: center; gap: 20px;">
 <img 
   src="./svg/css_old.svg"
   alt="CSS Logo"
-  width="400"
+  width="300"
 />
+
+<img 
+  src="./svg/html5.svg"
+  alt="html Logo"
+  width="300"
+/>
+<img 
+  src="./svg/javascript.svg"
+  alt="javascript Logo"
+  width="300"
+/>
+
+<img 
+  src="./svg/figma.svg"
+  alt="figma Logo"
+  width="300"
+/>
+</div>
+
 </div>
