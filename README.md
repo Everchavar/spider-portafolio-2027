@@ -32,6 +32,12 @@
   alt="Spider-Man Logo"
   width="300"
 />
+
+<img 
+  src="./assets/the-amazing-spiderman-2-tasm-gif-8hqety9stm9g398s.gif"
+  alt="Spider-Man Logo"
+  width="300"
+/>
 </div>
 </div>
 
