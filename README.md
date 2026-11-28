@@ -19,12 +19,31 @@
 </div>
 
 -----------------------------------------
+
 <div align="center">
-
-
+<div style="display: flex; justify-content: center; gap: 20px;">
 <img 
   src="./assets/spidergif.gif"
   alt="Spider-Man Logo"
+  width="300"
+/>
+<img 
+  src="./assets/milesmorales.gif"
+  alt="Spider-Man Logo"
+  width="300"
+/>
+</div>
+</div>
+
+-----------------------------------------
+
+<div align="center">
+
+# Tecnologías y lenguaje usado 💻
+
+<img 
+  src="./svg/css_old.svg"
+  alt="CSS Logo"
   width="400"
 />
 </div>
