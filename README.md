@@ -12,10 +12,19 @@
 </p>
 
 <img 
-  src="https://images.seeklogo.com/logo-png/55/2/spider-man-logo-png_seeklogo-555924.png"
+  src="./assets/spider.png"
   alt="Spider-Man Logo"
   width="400"
 />
 </div>
 
-------------------------------------------------------------------------------------------------------
+-----------------------------------------
+<div align="center">
+
+
+<img 
+  src="./assets/spidergif.gif"
+  alt="Spider-Man Logo"
+  width="400"
+/>
+</div>
