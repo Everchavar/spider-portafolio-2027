@@ -40,29 +40,23 @@
 <div align="center">
 
 # Tecnologías y lenguaje usado 💻
-<div style="display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 24px;">
-<img 
-  src="./svg/css_old.svg"
-  alt="CSS Logo"
-  width="140"
-/>
+<table>
+  <tr>
+    <td align="center">
+      <img src="./svg/html5.svg" alt="HTML5 Logo" width="90" />
+    </td>
+    <td align="center">
+      <img src="./svg/css_old.svg" alt="CSS Logo" width="90" />
+    </td>
+    <td align="center">
+      <img src="./svg/javascript.svg" alt="JavaScript Logo" width="90" />
+    </td>
+    <td align="center">
+      <img src="./svg/figma.svg" alt="Figma Logo" width="90" />
+    </td>
+  </tr>
+</table>
 
-<img 
-  src="./svg/html5.svg"
-  alt="html Logo"
-  width="140"
-/>
-<img 
-  src="./svg/javascript.svg"
-  alt="javascript Logo"
-  width="140"
-/>
-
-<img 
-  src="./svg/figma.svg"
-  alt="figma Logo"
-  width="140"
-/>
 </div>
 
 </div>
