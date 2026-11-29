@@ -40,7 +40,7 @@
 />
 
 <img 
-  src="./assets/amigable.gif"
+  src="./assets/amiagble.gif"
   alt="Spider-Man Logo"
   width="300"
 />
