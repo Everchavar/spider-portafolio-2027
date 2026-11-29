@@ -38,6 +38,18 @@
   alt="Spider-Man Logo"
   width="300"
 />
+
+<img 
+  src="./assets/amigable.gif"
+  alt="Spider-Man Logo"
+  width="300"
+/>
+
+<img 
+  src="./assets/spiderverse.gif"
+  alt="Spider-Man Logo"
+  width="300"
+/>
 </div>
 </div>
 
