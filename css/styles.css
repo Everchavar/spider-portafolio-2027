@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --color-primary: #B3000F;
+    --color-secondary: #1D4ED8;
+    --color-terciario: #191C1E;
+    --surface-color: #FFFFFF;
+    --from-field: #292C2E;
+    --form-surface: #191C1E;
+    /*color para fondo formulario*/
+    --canvas-color: #F6F7F9;
+    --muted-color: #596071;
+    /*Color para Texto secundario */
+    --sucess-color: #16803C;
+    /*Color para estados activo */
+    --line-color: #DFE3E7;
+    /*color de ciertos bordes*/
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 32px;
+}
+
+.logo img {
+    width: 50px;
+    height: auto;
+    display: block;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 24px;
+}
+
+nav a {
+    text-decoration: none;
+    color: inherit;
+}
