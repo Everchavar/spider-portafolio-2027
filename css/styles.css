@@ -23,6 +23,26 @@
     /*Color para estados activo */
     --line-color: #DFE3E7;
     /*color de ciertos bordes*/
+
+    /* Espaciado (unidad base: 4px) */
+    --space-2xs: 4px;
+    --space-xs: 8px;
+    --space-sm: 12px;
+    --space-md: 16px;
+    --space-lg: 24px;
+    --space-xl: 32px;
+    --space-2xl: 48px;
+    --space-3xl: 72px;
+
+    /* Redondeado */
+    --radius-controls: 10px;
+    /* Controles */
+    --radius-cards: 18px;
+    /* Tarjetas */
+    --radius-panels: 28px;
+    /* Paneles */
+    --radius-full: 9999px;
+    /* Badges */
 }
 
 /* =========================================
@@ -32,7 +52,7 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 16px 32px;
+    padding: var(--space-md) var(--space-xl);
 }
 
 .header__logo {
@@ -51,7 +71,7 @@
 .nav__list {
     display: flex;
     list-style: none;
-    gap: 24px;
+    gap: var(--space-lg);
 }
 
 .nav__link {
