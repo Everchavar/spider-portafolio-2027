@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
@@ -9,23 +9,104 @@
     <link rel="stylesheet" href="./css/styles.css">
 </head>
 
-<body>
+<body class="bg-canvas text-terciario antialiased">
 
-    <header class="header">
-        <a href="./index.html" class="header__logo">
-            <img src="./img/arañita.svg" alt="Logo araña" class="header__logo-img">
-        </a>
-        <nav class="nav">
-            <ul class="nav__list">
-                <li class="nav__item"><a href="#" class="nav__link">Inicio</a></li>
-                <li class="nav__item"><a href="#" class="nav__link">Sobre mí</a></li>
-                <li class="nav__item"><a href="#" class="nav__link">Contacto</a></li>
-            </ul>
-        </nav>
+    <header class="sticky top-0 z-50 bg-surface border-b-2 border-primary">
+        <div class="w-full px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+            <a href="#inicio" class="flex items-center gap-3 shrink-0">
+                <img src="./img/arañita.svg" alt="Logo de Ever Chávez" class="w-9 h-9 object-contain">
+                <span class="text-base font-bold tracking-tight text-terciario">Ever Chávez</span>
+            </a>
+
+            <div class="hidden lg:flex items-center gap-6">
+                <nav aria-label="Navegación principal">
+                    <ul class="flex items-center gap-6 text-sm font-medium text-muted">
+                        <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                        <li><a href="#acerca" class="nav-link">Acerca de mi</a></li>
+                        <li><a href="#interes" class="nav-link">Interés</a></li>
+                        <li><a href="#proyectos" class="nav-link">Proyectos</a></li>
+                        <li><a href="#logros" class="nav-link">Logros</a></li>
+                        <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                    </ul>
+                </nav>
+
+                <div class="flex items-center gap-3">
+                    <span
+                        class="inline-flex items-center gap-2 px-3 py-1.5 rounded-controls bg-success/10 text-success text-xs font-semibold shrink-0">
+                        <span class="flex items-center justify-center w-3.5 h-3.5 rounded-full bg-success/20"
+                            aria-hidden="true">
+                            <span class="w-2 h-2 rounded-full bg-success"></span>
+                        </span>
+                        Disponible
+                    </span>
+
+                    <div class="inline-flex items-center gap-1 p-1 rounded-full border border-line bg-canvas"
+                        role="group" aria-label="Cambiar tema">
+                        <button type="button" aria-label="Modo claro" aria-pressed="true"
+                            class="w-8 h-8 rounded-full flex items-center justify-center bg-surface border border-line/80 shadow-xs text-primary transition-colors cursor-pointer">
+                            <i data-lucide="sun" class="w-4 h-4 stroke-[2.2]" aria-hidden="true"></i>
+                        </button>
+                        <button type="button" aria-label="Modo oscuro" aria-pressed="false"
+                            class="w-8 h-8 rounded-full flex items-center justify-center text-muted hover:text-terciario transition-colors cursor-pointer">
+                            <i data-lucide="moon" class="w-4 h-4 stroke-[2]" aria-hidden="true"></i>
+                        </button>
+                    </div>
+
+                    <div class="inline-flex items-center gap-1 pl-3 pr-1 py-1 rounded-full border border-line bg-canvas"
+                        role="group" aria-label="Cambiar idioma">
+                        <i data-lucide="languages" class="w-4 h-4 text-muted mr-0.5 stroke-[2]" aria-hidden="true"></i>
+                        <button type="button" aria-label="Español" aria-pressed="true"
+                            class="w-8 h-8 rounded-full bg-primary text-surface text-xs font-semibold shadow-xs transition-colors cursor-pointer">
+                            ES
+                        </button>
+                        <button type="button" aria-label="Inglés" aria-pressed="false"
+                            class="w-8 h-8 rounded-full text-muted hover:text-terciario text-xs font-semibold transition-colors cursor-pointer">
+                            EN
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <button type="button" aria-label="Abrir menú de navegación"
+                class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-controls border border-line text-terciario hover:bg-canvas transition-colors cursor-pointer">
+                <i data-lucide="menu" class="w-5 h-5" aria-hidden="true"></i>
+            </button>
+        </div>
     </header>
-    <main>
-        <i data-lucide="sparkles"></i>
 
+    <main>
+        <section id="inicio" aria-labelledby="hero-title" class="bg-canvas overflow-hidden">
+            <div
+                class="w-full px-6 sm:px-10 lg:px-16 pt-12 lg:pt-16 pb-8 lg:pb-12 grid grid-cols-1 lg:grid-cols-12 items-end gap-10 lg:gap-12">
+                <div class="lg:col-span-6 pb-4 lg:pb-8 self-center flex flex-col items-start gap-6">
+                    <p
+                        class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 text-primary text-xs sm:text-sm font-medium">
+                        <i data-lucide="hand" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+                        <span>Hola, bienvenido a mi rincón digital</span>
+                    </p>
+
+                    <h1 id="hero-title"
+                        class="text-5xl sm:text-6xl lg:text-[4.25rem] font-bold leading-[1.06] tracking-tight text-terciario">
+                        Diseño y<br>
+                        desarrollo webs<br>
+                        con <span class="text-primary underline decoration-primary decoration-[4px] underline-offset-[6px]">pasión y</span><br>
+                        <span class="text-primary underline decoration-primary decoration-[4px] underline-offset-[6px]">precisión.</span>
+                    </h1>
+
+                    <p class="text-sm sm:text-base leading-relaxed text-muted">
+                        Diseño y desarrollo web con enfoque en detalles y calidad en el<br class="hidden sm:inline">
+                        código de productos software
+                    </p>
+                </div>
+
+                <figure class="lg:col-span-6 w-full flex justify-center lg:justify-end self-end">
+                    <div class="w-full max-w-xl lg:max-w-[600px] aspect-[4/3] overflow-hidden">
+                        <img src="./img/foto perfil transparentes.png" alt="Retrato de Ever Chávez"
+                            class="w-full h-full object-cover object-[50%_20%] select-none">
+                    </div>
+                </figure>
+            </div>
+        </section>
     </main>
 
     <script src="https://unpkg.com/lucide@latest"></script>

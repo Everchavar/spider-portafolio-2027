@@ -17,21 +17,23 @@
     --color-success: #16803C; /* color para estados activos */
     --color-line: #DFE3E7; /* color de ciertos bordes */
 
-    /* Espaciado (unidad base: 4px) */
-    --spacing-2xs: 4px;
-    --spacing-xs: 8px;
-    --spacing-sm: 12px;
-    --spacing-md: 16px;
-    --spacing-lg: 24px;
-    --spacing-xl: 32px;
-    --spacing-2xl: 48px;
-    --spacing-3xl: 72px;
-
     /* Redondeado */
     --radius-controls: 10px; /* Controles */
     --radius-cards: 18px; /* Tarjetas */
     --radius-panels: 28px; /* Paneles */
     --radius-full: 9999px; /* Badges */
+}
+
+/* Espaciado (unidad base: 4px) en :root para evitar colisión con max-w-* en Tailwind v4 */
+:root {
+    --space-2xs: 4px;
+    --space-xs: 8px;
+    --space-sm: 12px;
+    --space-md: 16px;
+    --space-lg: 24px;
+    --space-xl: 32px;
+    --space-2xl: 48px;
+    --space-3xl: 72px;
 }
 
 @layer base {
@@ -40,38 +42,23 @@
     }
 }
 
-/* =========================================
-   Bloques BEM (envueltos en @layer components
-   para no sobrescribir utilidades de Tailwind)
-   ========================================= */
 @layer components {
-    /* Bloque: Header */
-    .header {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        padding: var(--spacing-md) var(--spacing-xl);
+    .nav-link {
+        @apply relative pb-1 transition-colors duration-300 hover:text-primary;
     }
 
-    .header__logo {
-        display: inline-block;
+    .nav-link::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 0;
+        height: 2px;
+        background-color: var(--color-primary);
+        transition: width 0.35s ease;
     }
 
-    .header__logo-img {
-        width: 50px;
-        height: auto;
-        display: block;
-    }
-
-    /* Bloque: Nav */
-    .nav__list {
-        display: flex;
-        list-style: none;
-        gap: var(--spacing-lg);
-    }
-
-    .nav__link {
-        text-decoration: none;
-        color: inherit;
+    .nav-link:hover::after {
+        width: 100%;
     }
 }
