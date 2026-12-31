@@ -1,80 +1,77 @@
 @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap');
+@import "tailwindcss";
 
+@theme {
+    /* Tipografía */
+    --font-sans: "Space Grotesk", sans-serif;
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: "Space Grotesk", sans-serif;
-}
-
-:root {
+    /* Colores */
     --color-primary: #B3000F;
     --color-secondary: #1D4ED8;
     --color-terciario: #191C1E;
-    --surface-color: #FFFFFF;
-    --from-field: #292C2E;
-    --form-surface: #191C1E;
-    /*color para fondo formulario*/
-    --canvas-color: #F6F7F9;
-    --muted-color: #596071;
-    /*Color para Texto secundario */
-    --sucess-color: #16803C;
-    /*Color para estados activo */
-    --line-color: #DFE3E7;
-    /*color de ciertos bordes*/
+    --color-surface: #FFFFFF;
+    --color-form-field: #292C2E;
+    --color-form-surface: #191C1E; /* color para fondo formulario */
+    --color-canvas: #F6F7F9;
+    --color-muted: #596071; /* color para texto secundario */
+    --color-success: #16803C; /* color para estados activos */
+    --color-line: #DFE3E7; /* color de ciertos bordes */
 
     /* Espaciado (unidad base: 4px) */
-    --space-2xs: 4px;
-    --space-xs: 8px;
-    --space-sm: 12px;
-    --space-md: 16px;
-    --space-lg: 24px;
-    --space-xl: 32px;
-    --space-2xl: 48px;
-    --space-3xl: 72px;
+    --spacing-2xs: 4px;
+    --spacing-xs: 8px;
+    --spacing-sm: 12px;
+    --spacing-md: 16px;
+    --spacing-lg: 24px;
+    --spacing-xl: 32px;
+    --spacing-2xl: 48px;
+    --spacing-3xl: 72px;
 
     /* Redondeado */
-    --radius-controls: 10px;
-    /* Controles */
-    --radius-cards: 18px;
-    /* Tarjetas */
-    --radius-panels: 28px;
-    /* Paneles */
-    --radius-full: 9999px;
-    /* Badges */
+    --radius-controls: 10px; /* Controles */
+    --radius-cards: 18px; /* Tarjetas */
+    --radius-panels: 28px; /* Paneles */
+    --radius-full: 9999px; /* Badges */
+}
+
+@layer base {
+    body {
+        font-family: var(--font-sans);
+    }
 }
 
 /* =========================================
-   Bloque: Header
+   Bloques BEM (envueltos en @layer components
+   para no sobrescribir utilidades de Tailwind)
    ========================================= */
-.header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: var(--space-md) var(--space-xl);
-}
+@layer components {
+    /* Bloque: Header */
+    .header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: var(--spacing-md) var(--spacing-xl);
+    }
 
-.header__logo {
-    display: inline-block;
-}
+    .header__logo {
+        display: inline-block;
+    }
 
-.header__logo-img {
-    width: 50px;
-    height: auto;
-    display: block;
-}
+    .header__logo-img {
+        width: 50px;
+        height: auto;
+        display: block;
+    }
 
-/* =========================================
-   Bloque: Nav
-   ========================================= */
-.nav__list {
-    display: flex;
-    list-style: none;
-    gap: var(--space-lg);
-}
+    /* Bloque: Nav */
+    .nav__list {
+        display: flex;
+        list-style: none;
+        gap: var(--spacing-lg);
+    }
 
-.nav__link {
-    text-decoration: none;
-    color: inherit;
+    .nav__link {
+        text-decoration: none;
+        color: inherit;
+    }
 }
